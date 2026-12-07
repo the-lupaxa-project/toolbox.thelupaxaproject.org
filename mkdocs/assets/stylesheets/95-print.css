@@ -429,7 +429,7 @@
   .md-typeset .grid.cards a,
   .md-typeset .legal-notice .privacy-control,
   .md-typeset .legal-notice .privacy-control::after,
-  .md-typeset .legal-notice a.legal-mail::after,
+  .md-typeset .legal-notice .legal-mail a::after,
   .md-typeset .grid.cards .twemoji,
   .md-typeset .grid.cards .twemoji svg {
     color: #111a32 !important;
